@@ -1,0 +1,19 @@
+{
+  "thr": 2,
+  "split_seed": 4252754,
+  "model_seed": 7603948,
+  "hyperparams": {
+    "max_depth": 7,
+    "num_leaves": 40,
+    "learning_rate": 0.02,
+    "n_estimators": 100,
+    "min_child_samples": 30,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1,
+    "class_weight": {
+      "0": 1,
+      "1": 18
+    }
+  }
+}
